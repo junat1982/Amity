@@ -1,2 +1,2 @@
 # Amity
-Amity Inveontory
+Amity Inventory
